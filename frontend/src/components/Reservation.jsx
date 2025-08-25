@@ -18,15 +18,14 @@ const Reservation = () => {
     e.preventDefault();
     try {
       const { data } = await axios.post(
-        "http://localhost:4000/reservation/send",
-        { firstName, lastName, email, phone, date, time },
-        {
-          headers: {
-            "Content-Type": "application/json",
-          },
-          withCredentials: true,
-        }
-      );
+  `${import.meta.env.VITE_API_URL}/reservation/send`,
+  { firstName, lastName, email, phone, date, time },
+  {
+    headers: { "Content-Type": "application/json" },
+    withCredentials: true,
+  }
+);
+
       toast.success(data.message);
       setFirstName("");
       setLastName("");

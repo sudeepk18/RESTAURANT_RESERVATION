@@ -13,15 +13,14 @@ const About = () => {
               <p>The only thing we're serious about is food.</p>
             </div>
             <p className="mid">
-              Lorem ipsum dolor sit, amet consectetur adipisicing elit.
-              Provident possimus optio adipisci dolores impedit illum iusto
-              perferendis, laudantium quod accusamus consequuntur consectetur,
-              tempore nulla error iure reiciendis dolorem assumenda.
-              Necessitatibus fugit asperiores totam rem esse exercitationem
-              iusto ipsum qui dolore ex, accusantium repellat mollitia
-              repellendus.
+              Welcome to You, your perfect home away from home.
+              We offer world-class hospitality with comfort and elegance.
+              Located in the heart of the city for your convenience.
+              Enjoy luxurious rooms, fine dining, and top-class amenities.
+              Our dedicated team ensures every guest feels special.
+              Experience unforgettable stays and create lasting memories.
             </p>
-            <Link to={"/"}>
+            <Link to="menu" spy={true} smooth={true} duration={500}>
               Explore Menu{" "}
               <span>
                 <HiOutlineArrowRight />
